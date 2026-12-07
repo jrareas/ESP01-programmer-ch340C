@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ESP01-programmer-ch340C-cache") (type "Legacy") (uri "/Users/jareas/Nextcloud/KiCad/esp8266/ESP-01/ESP01-programmer-ch340C/ESP01-programmer-ch340C-cache.lib") (options "") (descr "Legacy project cache library"))
+)
