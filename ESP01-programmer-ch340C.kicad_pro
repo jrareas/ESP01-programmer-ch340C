@@ -256,7 +256,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "V1.5"
+      "sch_revision": "V1.6"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -786,7 +786,7 @@
         "uuid": "f2bdfb8b-7de0-487a-8dfd-26eb0f921178"
       }
     ],
-    "used_designators": "#PWR12-13,P1,PROG1,R2",
+    "used_designators": "#PWR6,#PWR12-13,J1,P1,PROG1,R2-3",
     "variants": []
   },
   "sheets": [
