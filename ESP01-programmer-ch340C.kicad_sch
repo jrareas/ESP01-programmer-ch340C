@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "CH340C USB to UART Programmer")
-		(rev "V1.6")
+		(rev "V1.7")
 	)
 	(lib_symbols
 		(symbol "Connector:USB_C_Receptacle_USB2.0_14P"
@@ -4610,6 +4610,28 @@
 			)
 		)
 	)
+	(global_label "D-"
+		(shape input)
+		(at 67.31 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "28dd818d-81ed-4906-a9aa-4df3ed7137c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.31 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "DTR"
 		(shape input)
 		(at 123.19 106.68 180)
@@ -5040,6 +5062,28 @@
 		(uuid "edfdcb56-1f5d-463b-968e-49f06581d5dd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 146.05 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "D+"
+		(shape input)
+		(at 67.31 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f6c1f7fa-36b8-44f1-8e76-fe2fdd080701")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.31 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
